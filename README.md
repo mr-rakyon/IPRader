@@ -33,3 +33,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/mr-rakyon/IPRadar.git
+cd IPRader
+python3 -m venv iprader-env
+source iprader-env/bin/activate
+python3 IPRader.py -h
