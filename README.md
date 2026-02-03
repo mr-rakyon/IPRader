@@ -32,4 +32,4 @@ useful information in a clean and rich table.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/IPRadar.git
+git clone https://github.com/mr-rakyon/IPRadar.git
